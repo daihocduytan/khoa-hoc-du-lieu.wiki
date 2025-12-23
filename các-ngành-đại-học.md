@@ -1,0 +1,2 @@
+Định hướng nghề nghiệp tương lai với các ngành đại học "hot" và đầy triển vọng. Nhanh tay đăng ký xét tuyển để nắm bắt cơ hội tuyệt vời này nhé!
+https://duytan.edu.vn/tuyen-sinh/Page/Education.aspx?id=0
